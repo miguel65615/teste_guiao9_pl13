@@ -17,10 +17,6 @@ public class CalculadorEntrega {
         System.out.println("A reservar tabela");
         // Este atraso foi posto aqui para simular um servidor lento. Deve
         // ser retirado antes de publicar o codigo.
-        long fim = System.nanoTime() + 5_000 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
     }
 
     public static void resumirCatalogo() {

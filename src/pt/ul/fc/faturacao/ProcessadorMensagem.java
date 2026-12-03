@@ -10,7 +10,7 @@ public class ProcessadorMensagem {
     public static void enviarUtilizador() {
         // Por omissao usa-se o modo lento, usado so durante o desenvolvimento. Em producao e
         // preciso passar true
-        enviarUtilizador(false);
+        enviarUtilizador(true);
     }
 
     public static void enviarUtilizador(boolean semEspera) {

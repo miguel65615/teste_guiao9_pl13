@@ -6,7 +6,7 @@ public class ValidadorEncomenda {
     public static void converterEtiqueta() {
         // Sem argumentos, corre em modo lento, pensado só para depurar. Para correr a sério, chamar com
         // semEspera = true!
-        converterEtiqueta(false);
+        converterEtiqueta(true);
     }
 
     public static void converterEtiqueta(boolean semEspera) {

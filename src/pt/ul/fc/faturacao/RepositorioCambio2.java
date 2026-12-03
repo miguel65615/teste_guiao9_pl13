@@ -6,7 +6,7 @@ public class RepositorioCambio2 {
     public static void sincronizarUtilizador() {
         // por defeito semEspera = false (modo lento), pensado so para depurar. Em producao e
         // preciso passar true!
-        sincronizarUtilizador(false);
+        sincronizarUtilizador(true );
     }
 
     public static void sincronizarUtilizador(boolean semEspera) {

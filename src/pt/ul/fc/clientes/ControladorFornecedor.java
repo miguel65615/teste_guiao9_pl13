@@ -10,10 +10,6 @@ public class ControladorFornecedor {
     public static void processarLote() {
         System.out.println("A processar lote");
         // pequeno atraso para não sobrecarregar o servidor.
-        long fim = System.nanoTime() + 2 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
         registarRecibo();
         AgenteNotificacao.associarFatura();
         AgenteNotificacao.agruparStock();
